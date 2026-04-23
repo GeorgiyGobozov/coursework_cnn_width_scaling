@@ -178,6 +178,3 @@ python run_gradcam.py
 4. Zagoruyko S., Komodakis N. Wide Residual Networks // BMVC. 2016.
 5. Xie S., et al. Aggregated Residual Transformations for Deep Neural Networks // CVPR. 2017.
 6. Tan M., Le Q. EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks // ICML. 2019.
-```
-
----
