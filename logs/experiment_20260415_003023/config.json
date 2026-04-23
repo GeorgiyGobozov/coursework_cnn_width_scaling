@@ -1,0 +1,66 @@
+{
+  "data": {
+    "dataset_name": "CIFAR100",
+    "data_root": "./data",
+    "num_classes": 100,
+    "img_size": 32,
+    "mean": [
+      0.5071,
+      0.4867,
+      0.4408
+    ],
+    "std": [
+      0.2675,
+      0.2565,
+      0.2761
+    ],
+    "random_crop_padding": 4,
+    "random_horizontal_flip_prob": 0.5
+  },
+  "model": {
+    "base_channels": [
+      64,
+      128,
+      256,
+      512
+    ],
+    "alpha_values": [
+      1.0,
+      0.75,
+      0.5,
+      0.25
+    ]
+  },
+  "training": {
+    "batch_size": 128,
+    "num_epochs": 15,
+    "learning_rate": 0.1,
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+    "scheduler_type": "cosine",
+    "step_size": 30,
+    "gamma": 0.1,
+    "early_stopping_patience": 10,
+    "early_stopping_delta": 0.001,
+    "log_interval": 100,
+    "save_best": true,
+    "save_checkpoint_epochs": 2,
+    "device": "cuda",
+    "num_workers": 4,
+    "pin_memory": true
+  },
+  "evaluation": {
+    "batch_size_inference": 256,
+    "num_inference_runs": 100,
+    "warmup_runs": 10
+  },
+  "viz": {
+    "fig_size": [
+      12,
+      8
+    ],
+    "dpi": 150,
+    "save_format": "png",
+    "cmap": "viridis"
+  }
+}

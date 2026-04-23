@@ -1,0 +1,70 @@
+PS C:\Users\Гоша\Desktop\coursework_cnn_width_scaling> py .\experiments\ablation_study.py
+============================================================
+ABLATION STUDY: Impact of Residual Connections (CIFAR-100)  
+============================================================
+
+[1/3] Loading CIFAR-100 data...
+
+[2/3] Training models WITHOUT residual connections...
+
+  --- Training alpha=1.0 (NO Residual) ---
+  Device: cuda
+  Parameters: 11.05M
+  Epoch 1/15: Train Acc=6.10%, Val Acc=8.91%
+  Epoch 2/15: Train Acc=13.11%, Val Acc=15.61%
+  Epoch 3/15: Train Acc=20.27%, Val Acc=23.30%
+  Epoch 4/15: Train Acc=27.51%, Val Acc=25.38%
+  Epoch 5/15: Train Acc=34.22%, Val Acc=29.36%
+  Epoch 6/15: Train Acc=40.05%, Val Acc=40.50%
+  Epoch 7/15: Train Acc=44.68%, Val Acc=40.14%
+  Epoch 8/15: Train Acc=49.48%, Val Acc=46.26%
+  Epoch 9/15: Train Acc=53.87%, Val Acc=50.44%
+  Epoch 10/15: Train Acc=57.55%, Val Acc=53.35%
+  Epoch 11/15: Train Acc=62.08%, Val Acc=56.89%
+  Epoch 12/15: Train Acc=66.57%, Val Acc=60.11%
+  Epoch 13/15: Train Acc=71.03%, Val Acc=62.87%
+  Epoch 14/15: Train Acc=74.61%, Val Acc=65.32%
+  Epoch 15/15: Train Acc=76.57%, Val Acc=65.96%
+
+  --- Training alpha=0.5 (NO Residual) ---
+  Device: cuda
+  Parameters: 2.78M
+  Epoch 1/15: Train Acc=5.11%, Val Acc=8.11%
+  Epoch 2/15: Train Acc=11.57%, Val Acc=13.22%
+  Epoch 3/15: Train Acc=17.94%, Val Acc=19.42%
+  Epoch 4/15: Train Acc=24.61%, Val Acc=26.36%
+  Epoch 5/15: Train Acc=30.78%, Val Acc=29.16%
+  Epoch 6/15: Train Acc=35.94%, Val Acc=30.96%
+  Epoch 7/15: Train Acc=40.37%, Val Acc=36.67%
+  Epoch 8/15: Train Acc=43.99%, Val Acc=40.57%
+  Epoch 9/15: Train Acc=48.11%, Val Acc=45.17%
+  Epoch 10/15: Train Acc=52.28%, Val Acc=45.01%
+  Epoch 11/15: Train Acc=56.31%, Val Acc=51.42%
+  Epoch 12/15: Train Acc=60.15%, Val Acc=56.14%
+  Epoch 13/15: Train Acc=63.94%, Val Acc=58.52%
+  Epoch 14/15: Train Acc=66.68%, Val Acc=60.75%
+  Epoch 15/15: Train Acc=69.22%, Val Acc=61.60%
+
+============================================================
+ABLATION STUDY RESULTS
+============================================================
+
+Comparison after 10 epochs on CIFAR-100:
+
+Model                With Residual      Without Residual   Difference
+----------------------------------------------------------------------
+Alpha=1.0             71.46%            65.96%            +5.50%
+Alpha=0.5             67.93%            61.60%            +6.33%
+
+============================================================
+CONCLUSION:
+============================================================
+Residual connections are critical for deep network performance.
+Without residuals, accuracy drops by 5.5%
+for alpha=1.0 and 6.3% for alpha=0.5.
+
+This validates the original ResNet paper's findings that skip
+connections enable effective training of deeper networks.
+
+Graph saved to: ./results/ablation/ablation_study_cifar100.png
+PS C:\Users\Гоша\Desktop\coursework_cnn_width_scaling> 

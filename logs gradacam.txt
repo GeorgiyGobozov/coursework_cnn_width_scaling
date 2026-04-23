@@ -1,0 +1,165 @@
+PS C:\Users\Гоша\Desktop\coursework_cnn_width_scaling> py .\run_gradcam.py
+============================================================
+GRAD-CAM VISUALIZATION FOR COURSEWORK (CIFAR-100)
+============================================================
+
+Found experiment directory: ./logs\experiment_20260415_003023
+
+Loading test images from CIFAR-100...
+Loaded 6 images from CIFAR-100
+
+Selected images:
+  1. Image 0: mountain (class 49)
+  2. Image 1: forest (class 33)
+  3. Image 2: seal (class 72)
+  4. Image 3: mushroom (class 51)
+  5. Image 4: sea (class 71)
+  6. Image 5: tulip (class 92)
+
+==================================================
+Generating Grad-CAM for alpha=1.0
+==================================================
+Loading model with alpha=1.0
+  Auto-detected: ./logs\experiment_20260415_003023\alpha_1.0\best_model.pth
+  ✓ Loaded checkpoint from ./logs\experiment_20260415_003023\alpha_1.0\best_model.pth
+    Best accuracy: 71.46%
+    Epoch: 15
+  Using device: cuda
+  Image 1: True=mountain, Pred=road (conf=0.819)
+INFO:visualization.gradcam:Using target layer: layer4.1.conv2
+C:\Users\Гоша\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\torch\nn\modules\module.py:1830: FutureWarning: Using a non-full backward hook when the forward contains multiple autograd Nodes is deprecated and will be removed in future versions. This hook will be missing some grad_input. Please use register_full_backward_hook to get the documented behavior.    
+  self._maybe_warn_non_full_backward_hook(args, result, grad_fn)
+INFO:visualization.gradcam:Target class: 68, Confidence: 0.8186
+    ✓ Saved: ./results/gradcam\alpha_1.0\gradcam_sample_1_true_mountain_pred_road.png
+  Image 2: True=forest, Pred=forest (conf=0.963)
+INFO:visualization.gradcam:Using target layer: layer4.1.conv2
+INFO:visualization.gradcam:Target class: 33, Confidence: 0.9626
+    ✓ Saved: ./results/gradcam\alpha_1.0\gradcam_sample_2_true_forest_pred_forest.png
+  Image 3: True=seal, Pred=otter (conf=0.458)
+INFO:visualization.gradcam:Using target layer: layer4.1.conv2
+INFO:visualization.gradcam:Target class: 55, Confidence: 0.4576
+    ✓ Saved: ./results/gradcam\alpha_1.0\gradcam_sample_3_true_seal_pred_otter.png
+  Image 4: True=mushroom, Pred=mushroom (conf=0.977)
+INFO:visualization.gradcam:Using target layer: layer4.1.conv2
+INFO:visualization.gradcam:Target class: 51, Confidence: 0.9770
+    ✓ Saved: ./results/gradcam\alpha_1.0\gradcam_sample_4_true_mushroom_pred_mushroom.png
+  Image 5: True=sea, Pred=sea (conf=0.780)
+INFO:visualization.gradcam:Using target layer: layer4.1.conv2
+INFO:visualization.gradcam:Target class: 71, Confidence: 0.7803
+    ✓ Saved: ./results/gradcam\alpha_1.0\gradcam_sample_5_true_sea_pred_sea.png
+  Image 6: True=tulip, Pred=bee (conf=0.986)
+INFO:visualization.gradcam:Using target layer: layer4.1.conv2
+INFO:visualization.gradcam:Target class: 6, Confidence: 0.9859
+    ✓ Saved: ./results/gradcam\alpha_1.0\gradcam_sample_6_true_tulip_pred_bee.png
+  ✓ Saved summary: ./results/gradcam\alpha_1.0\summary_alpha_1.0.png
+
+==================================================
+Generating Grad-CAM for alpha=0.75
+==================================================
+Loading model with alpha=0.75
+  Auto-detected: ./logs\experiment_20260415_003023\alpha_0.75\best_model.pth
+  ✓ Loaded checkpoint from ./logs\experiment_20260415_003023\alpha_0.75\best_model.pth
+    Best accuracy: 69.75%
+    Epoch: 15
+  Using device: cuda
+  Image 1: True=mountain, Pred=man (conf=0.274)
+INFO:visualization.gradcam:Using target layer: layer4.1.conv2
+INFO:visualization.gradcam:Target class: 46, Confidence: 0.2741
+    ✓ Saved: ./results/gradcam\alpha_0.75\gradcam_sample_1_true_mountain_pred_man.png
+  Image 2: True=forest, Pred=forest (conf=0.955)
+INFO:visualization.gradcam:Using target layer: layer4.1.conv2
+INFO:visualization.gradcam:Target class: 33, Confidence: 0.9555
+    ✓ Saved: ./results/gradcam\alpha_0.75\gradcam_sample_2_true_forest_pred_forest.png
+  Image 3: True=seal, Pred=otter (conf=0.391)
+INFO:visualization.gradcam:Using target layer: layer4.1.conv2
+INFO:visualization.gradcam:Target class: 55, Confidence: 0.3909
+    ✓ Saved: ./results/gradcam\alpha_0.75\gradcam_sample_3_true_seal_pred_otter.png
+  Image 4: True=mushroom, Pred=mushroom (conf=0.882)
+INFO:visualization.gradcam:Using target layer: layer4.1.conv2
+INFO:visualization.gradcam:Target class: 51, Confidence: 0.8821
+    ✓ Saved: ./results/gradcam\alpha_0.75\gradcam_sample_4_true_mushroom_pred_mushroom.png
+  Image 5: True=sea, Pred=sea (conf=0.826)
+INFO:visualization.gradcam:Using target layer: layer4.1.conv2
+INFO:visualization.gradcam:Target class: 71, Confidence: 0.8264
+    ✓ Saved: ./results/gradcam\alpha_0.75\gradcam_sample_5_true_sea_pred_sea.png
+  Image 6: True=tulip, Pred=bee (conf=0.785)
+INFO:visualization.gradcam:Using target layer: layer4.1.conv2
+INFO:visualization.gradcam:Target class: 6, Confidence: 0.7846
+    ✓ Saved: ./results/gradcam\alpha_0.75\gradcam_sample_6_true_tulip_pred_bee.png
+  ✓ Saved summary: ./results/gradcam\alpha_0.75\summary_alpha_0.75.png
+
+==================================================
+Generating Grad-CAM for alpha=0.5
+==================================================
+Loading model with alpha=0.5
+  Auto-detected: ./logs\experiment_20260415_003023\alpha_0.5\best_model.pth
+  ✓ Loaded checkpoint from ./logs\experiment_20260415_003023\alpha_0.5\best_model.pth
+    Best accuracy: 67.93%
+    Epoch: 15
+  Using device: cuda
+  Image 1: True=mountain, Pred=man (conf=0.250)
+INFO:visualization.gradcam:Using target layer: layer4.1.conv2
+INFO:visualization.gradcam:Target class: 46, Confidence: 0.2499
+    ✓ Saved: ./results/gradcam\alpha_0.5\gradcam_sample_1_true_mountain_pred_man.png
+  Image 2: True=forest, Pred=forest (conf=0.912)
+INFO:visualization.gradcam:Using target layer: layer4.1.conv2
+INFO:visualization.gradcam:Target class: 33, Confidence: 0.9125
+    ✓ Saved: ./results/gradcam\alpha_0.5\gradcam_sample_2_true_forest_pred_forest.png
+  Image 3: True=seal, Pred=otter (conf=0.566)
+INFO:visualization.gradcam:Using target layer: layer4.1.conv2
+INFO:visualization.gradcam:Target class: 55, Confidence: 0.5661
+    ✓ Saved: ./results/gradcam\alpha_0.5\gradcam_sample_3_true_seal_pred_otter.png
+  Image 4: True=mushroom, Pred=mushroom (conf=0.573)
+INFO:visualization.gradcam:Using target layer: layer4.1.conv2
+INFO:visualization.gradcam:Target class: 51, Confidence: 0.5730
+    ✓ Saved: ./results/gradcam\alpha_0.5\gradcam_sample_4_true_mushroom_pred_mushroom.png
+  Image 5: True=sea, Pred=sea (conf=0.886)
+INFO:visualization.gradcam:Using target layer: layer4.1.conv2
+INFO:visualization.gradcam:Target class: 71, Confidence: 0.8863
+    ✓ Saved: ./results/gradcam\alpha_0.5\gradcam_sample_5_true_sea_pred_sea.png
+  Image 6: True=tulip, Pred=spider (conf=0.746)
+INFO:visualization.gradcam:Using target layer: layer4.1.conv2
+INFO:visualization.gradcam:Target class: 79, Confidence: 0.7463
+    ✓ Saved: ./results/gradcam\alpha_0.5\gradcam_sample_6_true_tulip_pred_spider.png
+  ✓ Saved summary: ./results/gradcam\alpha_0.5\summary_alpha_0.5.png
+
+==================================================
+Generating Grad-CAM for alpha=0.25
+==================================================
+Loading model with alpha=0.25
+  Auto-detected: ./logs\experiment_20260415_003023\alpha_0.25\best_model.pth
+  ✓ Loaded checkpoint from ./logs\experiment_20260415_003023\alpha_0.25\best_model.pth
+    Best accuracy: 61.79%
+    Epoch: 15
+  Using device: cuda
+  Image 1: True=mountain, Pred=train (conf=0.382)
+INFO:visualization.gradcam:Using target layer: layer4.1.conv2
+INFO:visualization.gradcam:Target class: 90, Confidence: 0.3820
+    ✓ Saved: ./results/gradcam\alpha_0.25\gradcam_sample_1_true_mountain_pred_train.png
+  Image 2: True=forest, Pred=forest (conf=0.518)
+INFO:visualization.gradcam:Using target layer: layer4.1.conv2
+INFO:visualization.gradcam:Target class: 33, Confidence: 0.5185
+    ✓ Saved: ./results/gradcam\alpha_0.25\gradcam_sample_2_true_forest_pred_forest.png
+  Image 3: True=seal, Pred=turtle (conf=0.395)
+INFO:visualization.gradcam:Using target layer: layer4.1.conv2
+INFO:visualization.gradcam:Target class: 93, Confidence: 0.3947
+    ✓ Saved: ./results/gradcam\alpha_0.25\gradcam_sample_3_true_seal_pred_turtle.png
+  Image 4: True=mushroom, Pred=mushroom (conf=0.195)
+INFO:visualization.gradcam:Using target layer: layer4.1.conv2
+INFO:visualization.gradcam:Target class: 51, Confidence: 0.1950
+    ✓ Saved: ./results/gradcam\alpha_0.25\gradcam_sample_4_true_mushroom_pred_mushroom.png
+  Image 5: True=sea, Pred=sea (conf=0.924)
+INFO:visualization.gradcam:Using target layer: layer4.1.conv2
+INFO:visualization.gradcam:Target class: 71, Confidence: 0.9243
+    ✓ Saved: ./results/gradcam\alpha_0.25\gradcam_sample_5_true_sea_pred_sea.png
+  Image 6: True=tulip, Pred=spider (conf=0.883)
+INFO:visualization.gradcam:Using target layer: layer4.1.conv2
+INFO:visualization.gradcam:Target class: 79, Confidence: 0.8830
+    ✓ Saved: ./results/gradcam\alpha_0.25\gradcam_sample_6_true_tulip_pred_spider.png
+  ✓ Saved summary: ./results/gradcam\alpha_0.25\summary_alpha_0.25.png
+
+============================================================
+GRAD-CAM GENERATION COMPLETED!
+Results saved to: ./results/gradcam
+============================================================
+PS C:\Users\Гоша\Desktop\coursework_cnn_width_scaling> 

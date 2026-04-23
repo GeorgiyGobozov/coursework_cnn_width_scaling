@@ -1,0 +1,7 @@
+{
+  "best_acc": 67.93,
+  "best_epoch": 15,
+  "training_time": 764.866692,
+  "alpha": 0.5,
+  "model_params": 2.82074
+}

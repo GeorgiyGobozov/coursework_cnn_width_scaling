@@ -1,0 +1,28 @@
+# Обученные модели и логи
+*.pth
+*.pt
+checkpoints/
+
+# Данные (CIFAR-100 весит ~160 МБ)
+
+cifar-100-python/
+cifar-100-python.tar.gz
+
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+.vscode/
+.idea/
+*.swp
+*.swo

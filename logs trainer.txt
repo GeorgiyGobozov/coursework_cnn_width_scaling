@@ -1,0 +1,578 @@
+PS C:\Users\Гоша\Desktop\coursework_cnn_width_scaling> .\run_experiments.bat
+======================================== 
+FULL PIPELINE: CNN Width Scaling Research
+======================================== 
+
+[1/5] Checking environment...
+OK: Python found
+
+[2/5] Installing dependencies...
+OK: Dependencies installed
+
+[3/5] Creating directory structure...
+OK: Directories created
+
+[4/5] Running experiments...
+This will take significant time (50 epochs per model)
+
+INFO:__main__:Created directory: ./data
+INFO:__main__:Created directory: ./logs
+INFO:__main__:Created directory: ./results
+INFO:__main__:Created directory: ./results/figures
+INFO:__main__:Created directory: ./results/tables
+INFO:__main__:Created directory: ./results/gradcam
+INFO:__main__:Created directory: ./checkpoints
+INFO:__main__:Loading CIFAR-100 dataset...
+INFO:data.dataset:Train dataset size: 50000
+INFO:data.dataset:Test dataset size: 10000
+INFO:data.dataset:Number of classes: 100
+INFO:__main__:Performing EDA...
+INFO:data.dataset:Class distribution analysis:
+INFO:data.dataset:  Min samples per class: 500
+INFO:data.dataset:  Max samples per class: 500
+INFO:data.dataset:  Mean samples per class: 500.00
+INFO:data.dataset:  Std samples per class: 0.00
+INFO:data.dataset:Dataset is perfectly balanced
+INFO:__main__:
+============================================================
+INFO:__main__:Starting experiment for alpha=1.0
+INFO:__main__:============================================================
+
+Creating ResNet-18 with alpha=1.0
+  Base channels: [64, 128, 256, 512]
+  Scaled channels: [64, 128, 256, 512]
+  Total parameters: 11.22M
+  Trainable parameters: 11.22M
+INFO:training.trainer:Trainer initialized on device: cuda
+INFO:training.trainer:Training config: {'batch_size': 128, 'num_epochs': 15, 'learning_rate': 0.1, 'momentum': 0.9, 'weight_decay': 0.0005, 'scheduler_type': 'cosine', 'step_size': 30, 'gamma': 0.1}
+INFO:training.trainer:Starting training...
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 1/15
+INFO:training.trainer:Train Loss: 3.9717, Train Acc: 8.44%
+INFO:training.trainer:Val Loss: 3.6643, Val Acc: 12.23%
+INFO:training.trainer:Learning Rate: 0.098907
+INFO:training.trainer:Saved best model with accuracy: 12.23%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 2/15
+INFO:training.trainer:Train Loss: 3.3247, Train Acc: 18.74%
+INFO:training.trainer:Val Loss: 3.0703, Val Acc: 22.74%
+INFO:training.trainer:Learning Rate: 0.095677
+INFO:training.trainer:Saved best model with accuracy: 22.74%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 3/15
+INFO:training.trainer:Train Loss: 2.7513, Train Acc: 28.96%
+INFO:training.trainer:Val Loss: 2.8158, Val Acc: 30.97%
+INFO:training.trainer:Learning Rate: 0.090451
+INFO:training.trainer:Saved best model with accuracy: 30.97%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 4/15
+INFO:training.trainer:Train Loss: 2.2885, Train Acc: 38.50%
+INFO:training.trainer:Val Loss: 2.2614, Val Acc: 39.96%
+INFO:training.trainer:Learning Rate: 0.083457
+INFO:training.trainer:Saved best model with accuracy: 39.96%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 5/15
+INFO:training.trainer:Train Loss: 1.9727, Train Acc: 45.58%
+INFO:training.trainer:Val Loss: 2.0244, Val Acc: 45.64%
+INFO:training.trainer:Learning Rate: 0.075000
+INFO:training.trainer:Saved best model with accuracy: 45.64%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 6/15
+INFO:training.trainer:Train Loss: 1.7442, Train Acc: 51.26%
+INFO:training.trainer:Val Loss: 2.0811, Val Acc: 44.81%
+INFO:training.trainer:Learning Rate: 0.065451
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 7/15
+INFO:training.trainer:Train Loss: 1.5626, Train Acc: 55.78%
+INFO:training.trainer:Val Loss: 1.7817, Val Acc: 51.22%
+INFO:training.trainer:Learning Rate: 0.055226
+INFO:training.trainer:Saved best model with accuracy: 51.22%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 8/15
+INFO:training.trainer:Train Loss: 1.4106, Train Acc: 59.54%
+INFO:training.trainer:Val Loss: 1.6162, Val Acc: 54.99%
+INFO:training.trainer:Learning Rate: 0.044774
+INFO:training.trainer:Saved best model with accuracy: 54.99%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 9/15
+INFO:training.trainer:Train Loss: 1.2423, Train Acc: 63.76%
+INFO:training.trainer:Val Loss: 1.4692, Val Acc: 58.58%
+INFO:training.trainer:Learning Rate: 0.034549
+INFO:training.trainer:Saved best model with accuracy: 58.58%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 10/15
+INFO:training.trainer:Train Loss: 1.1030, Train Acc: 67.45%
+INFO:training.trainer:Val Loss: 1.4169, Val Acc: 60.24%
+INFO:training.trainer:Learning Rate: 0.025000
+INFO:training.trainer:Saved best model with accuracy: 60.24%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 11/15
+INFO:training.trainer:Train Loss: 0.9539, Train Acc: 71.50%
+INFO:training.trainer:Val Loss: 1.2561, Val Acc: 64.55%
+INFO:training.trainer:Learning Rate: 0.016543
+INFO:training.trainer:Saved best model with accuracy: 64.55%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 12/15
+INFO:training.trainer:Train Loss: 0.7849, Train Acc: 76.68%
+INFO:training.trainer:Val Loss: 1.1649, Val Acc: 66.96%
+INFO:training.trainer:Learning Rate: 0.009549
+INFO:training.trainer:Saved best model with accuracy: 66.96%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 13/15
+INFO:training.trainer:Train Loss: 0.6469, Train Acc: 80.63%
+INFO:training.trainer:Val Loss: 1.0872, Val Acc: 69.30%
+INFO:training.trainer:Learning Rate: 0.004323
+INFO:training.trainer:Saved best model with accuracy: 69.30%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 14/15
+INFO:training.trainer:Train Loss: 0.5352, Train Acc: 84.37%
+INFO:training.trainer:Val Loss: 1.0325, Val Acc: 70.63%
+INFO:training.trainer:Learning Rate: 0.001093
+INFO:training.trainer:Saved best model with accuracy: 70.63%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 15/15
+INFO:training.trainer:Train Loss: 0.4727, Train Acc: 86.33%
+INFO:training.trainer:Val Loss: 1.0074, Val Acc: 71.46%
+INFO:training.trainer:Learning Rate: 0.000000
+INFO:training.trainer:Saved best model with accuracy: 71.46%
+INFO:training.trainer:
+Training completed in 1304.57 seconds
+INFO:training.trainer:Best validation accuracy: 71.46% at epoch 15
+INFO:__main__:
+============================================================
+INFO:__main__:Starting experiment for alpha=0.75
+INFO:__main__:============================================================
+
+Creating ResNet-18 with alpha=0.75
+  Base channels: [64, 128, 256, 512]
+  Scaled channels: [48, 96, 192, 384]
+  Total parameters: 6.32M
+  Trainable parameters: 6.32M
+INFO:training.trainer:Trainer initialized on device: cuda
+INFO:training.trainer:Training config: {'batch_size': 128, 'num_epochs': 15, 'learning_rate': 0.1, 'momentum': 0.9, 'weight_decay': 0.0005, 'scheduler_type': 'cosine', 'step_size': 30, 'gamma': 0.1}
+INFO:training.trainer:Starting training...
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 1/15
+INFO:training.trainer:Train Loss: 3.9618, Train Acc: 8.59%
+INFO:training.trainer:Val Loss: 3.7019, Val Acc: 12.33%
+INFO:training.trainer:Learning Rate: 0.098907
+INFO:training.trainer:Saved best model with accuracy: 12.33%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 2/15
+INFO:training.trainer:Train Loss: 3.3216, Train Acc: 18.72%
+INFO:training.trainer:Val Loss: 3.2773, Val Acc: 19.82%
+INFO:training.trainer:Learning Rate: 0.095677
+INFO:training.trainer:Saved best model with accuracy: 19.82%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 3/15
+INFO:training.trainer:Train Loss: 2.7578, Train Acc: 29.13%
+INFO:training.trainer:Val Loss: 2.7359, Val Acc: 29.09%
+INFO:training.trainer:Learning Rate: 0.090451
+INFO:training.trainer:Saved best model with accuracy: 29.09%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 4/15
+INFO:training.trainer:Train Loss: 2.3115, Train Acc: 38.28%
+INFO:training.trainer:Val Loss: 2.3934, Val Acc: 37.84%
+INFO:training.trainer:Learning Rate: 0.083457
+INFO:training.trainer:Saved best model with accuracy: 37.84%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 5/15
+INFO:training.trainer:Train Loss: 2.0077, Train Acc: 45.13%
+INFO:training.trainer:Val Loss: 2.1143, Val Acc: 43.31%
+INFO:training.trainer:Learning Rate: 0.075000
+INFO:training.trainer:Saved best model with accuracy: 43.31%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 6/15
+INFO:training.trainer:Train Loss: 1.7961, Train Acc: 50.07%
+INFO:training.trainer:Val Loss: 1.9752, Val Acc: 46.74%
+INFO:training.trainer:Learning Rate: 0.065451
+INFO:training.trainer:Saved best model with accuracy: 46.74%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 7/15
+INFO:training.trainer:Train Loss: 1.6216, Train Acc: 54.34%
+INFO:training.trainer:Val Loss: 1.8589, Val Acc: 49.65%
+INFO:training.trainer:Learning Rate: 0.055226
+INFO:training.trainer:Saved best model with accuracy: 49.65%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 8/15
+INFO:training.trainer:Train Loss: 1.4640, Train Acc: 58.18%
+INFO:training.trainer:Val Loss: 1.8652, Val Acc: 50.37%
+INFO:training.trainer:Learning Rate: 0.044774
+INFO:training.trainer:Saved best model with accuracy: 50.37%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 9/15
+INFO:training.trainer:Train Loss: 1.3245, Train Acc: 61.96%
+INFO:training.trainer:Val Loss: 1.4924, Val Acc: 57.86%
+INFO:training.trainer:Learning Rate: 0.034549
+INFO:training.trainer:Saved best model with accuracy: 57.86%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 10/15
+INFO:training.trainer:Train Loss: 1.1747, Train Acc: 65.83%
+INFO:training.trainer:Val Loss: 1.5124, Val Acc: 57.65%
+INFO:training.trainer:Learning Rate: 0.025000
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 11/15
+INFO:training.trainer:Train Loss: 1.0268, Train Acc: 69.84%
+INFO:training.trainer:Val Loss: 1.3574, Val Acc: 61.71%
+INFO:training.trainer:Learning Rate: 0.016543
+INFO:training.trainer:Saved best model with accuracy: 61.71%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 12/15
+INFO:training.trainer:Train Loss: 0.8788, Train Acc: 74.09%
+INFO:training.trainer:Val Loss: 1.2200, Val Acc: 65.38%
+INFO:training.trainer:Learning Rate: 0.009549
+INFO:training.trainer:Saved best model with accuracy: 65.38%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 13/15
+INFO:training.trainer:Train Loss: 0.7404, Train Acc: 77.88%
+INFO:training.trainer:Val Loss: 1.1491, Val Acc: 67.38%
+INFO:training.trainer:Learning Rate: 0.004323
+INFO:training.trainer:Saved best model with accuracy: 67.38%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 14/15
+INFO:training.trainer:Train Loss: 0.6309, Train Acc: 81.44%
+INFO:training.trainer:Val Loss: 1.0879, Val Acc: 69.25%
+INFO:training.trainer:Learning Rate: 0.001093
+INFO:training.trainer:Saved best model with accuracy: 69.25%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 15/15
+INFO:training.trainer:Train Loss: 0.5622, Train Acc: 83.55%
+INFO:training.trainer:Val Loss: 1.0633, Val Acc: 69.75%
+INFO:training.trainer:Learning Rate: 0.000000
+INFO:training.trainer:Saved best model with accuracy: 69.75%
+INFO:training.trainer:
+Training completed in 1053.08 seconds
+INFO:training.trainer:Best validation accuracy: 69.75% at epoch 15
+INFO:__main__:
+============================================================
+INFO:__main__:Starting experiment for alpha=0.5
+INFO:__main__:============================================================
+
+Creating ResNet-18 with alpha=0.5
+  Base channels: [64, 128, 256, 512]
+  Scaled channels: [32, 64, 128, 256]
+  Total parameters: 2.82M
+  Trainable parameters: 2.82M
+INFO:training.trainer:Trainer initialized on device: cuda
+INFO:training.trainer:Training config: {'batch_size': 128, 'num_epochs': 15, 'learning_rate': 0.1, 'momentum': 0.9, 'weight_decay': 0.0005, 'scheduler_type': 'cosine', 'step_size': 30, 'gamma': 0.1}
+INFO:training.trainer:Starting training...
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 1/15
+INFO:training.trainer:Train Loss: 3.9727, Train Acc: 8.16%
+INFO:training.trainer:Val Loss: 3.7548, Val Acc: 11.20%
+INFO:training.trainer:Learning Rate: 0.098907
+INFO:training.trainer:Saved best model with accuracy: 11.20%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 2/15
+INFO:training.trainer:Train Loss: 3.3347, Train Acc: 18.30%
+INFO:training.trainer:Val Loss: 3.2555, Val Acc: 20.47%
+INFO:training.trainer:Learning Rate: 0.095677
+INFO:training.trainer:Saved best model with accuracy: 20.47%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 3/15
+INFO:training.trainer:Train Loss: 2.7712, Train Acc: 28.79%
+INFO:training.trainer:Val Loss: 2.6337, Val Acc: 32.82%
+INFO:training.trainer:Learning Rate: 0.090451
+INFO:training.trainer:Saved best model with accuracy: 32.82%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 4/15
+INFO:training.trainer:Train Loss: 2.3616, Train Acc: 36.87%
+INFO:training.trainer:Val Loss: 2.3893, Val Acc: 36.96%
+INFO:training.trainer:Learning Rate: 0.083457
+INFO:training.trainer:Saved best model with accuracy: 36.96%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 5/15
+INFO:training.trainer:Train Loss: 2.0796, Train Acc: 43.02%
+INFO:training.trainer:Val Loss: 2.0874, Val Acc: 43.97%
+INFO:training.trainer:Learning Rate: 0.075000
+INFO:training.trainer:Saved best model with accuracy: 43.97%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 6/15
+INFO:training.trainer:Train Loss: 1.8634, Train Acc: 48.45%
+INFO:training.trainer:Val Loss: 1.9891, Val Acc: 45.70%
+INFO:training.trainer:Learning Rate: 0.065451
+INFO:training.trainer:Saved best model with accuracy: 45.70%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 7/15
+INFO:training.trainer:Train Loss: 1.7045, Train Acc: 52.56%
+INFO:training.trainer:Val Loss: 2.1009, Val Acc: 45.12%
+INFO:training.trainer:Learning Rate: 0.055226
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 8/15
+INFO:training.trainer:Train Loss: 1.5712, Train Acc: 55.77%
+INFO:training.trainer:Val Loss: 1.7065, Val Acc: 53.09%
+INFO:training.trainer:Learning Rate: 0.044774
+INFO:training.trainer:Saved best model with accuracy: 53.09%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 9/15
+INFO:training.trainer:Train Loss: 1.4246, Train Acc: 59.39%
+INFO:training.trainer:Val Loss: 1.6232, Val Acc: 54.82%
+INFO:training.trainer:Learning Rate: 0.034549
+INFO:training.trainer:Saved best model with accuracy: 54.82%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 10/15
+INFO:training.trainer:Train Loss: 1.2902, Train Acc: 62.80%
+INFO:training.trainer:Val Loss: 1.5198, Val Acc: 57.49%
+INFO:training.trainer:Learning Rate: 0.025000
+INFO:training.trainer:Saved best model with accuracy: 57.49%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 11/15
+INFO:training.trainer:Train Loss: 1.1528, Train Acc: 66.40%
+INFO:training.trainer:Val Loss: 1.3648, Val Acc: 61.37%
+INFO:training.trainer:Learning Rate: 0.016543
+INFO:training.trainer:Saved best model with accuracy: 61.37%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 12/15
+INFO:training.trainer:Train Loss: 1.0108, Train Acc: 70.38%
+INFO:training.trainer:Val Loss: 1.2896, Val Acc: 63.66%
+INFO:training.trainer:Learning Rate: 0.009549
+INFO:training.trainer:Saved best model with accuracy: 63.66%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 13/15
+INFO:training.trainer:Train Loss: 0.8794, Train Acc: 74.24%
+INFO:training.trainer:Val Loss: 1.2414, Val Acc: 64.95%
+INFO:training.trainer:Learning Rate: 0.004323
+INFO:training.trainer:Saved best model with accuracy: 64.95%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 14/15
+INFO:training.trainer:Train Loss: 0.7805, Train Acc: 76.97%
+INFO:training.trainer:Val Loss: 1.1407, Val Acc: 67.41%
+INFO:training.trainer:Learning Rate: 0.001093
+INFO:training.trainer:Saved best model with accuracy: 67.41%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 15/15
+INFO:training.trainer:Train Loss: 0.7162, Train Acc: 79.01%
+INFO:training.trainer:Val Loss: 1.1264, Val Acc: 67.93%
+INFO:training.trainer:Learning Rate: 0.000000
+INFO:training.trainer:Saved best model with accuracy: 67.93%
+INFO:training.trainer:
+Training completed in 764.87 seconds
+INFO:training.trainer:Best validation accuracy: 67.93% at epoch 15
+INFO:__main__:
+============================================================
+INFO:__main__:Starting experiment for alpha=0.25
+INFO:__main__:============================================================
+
+Creating ResNet-18 with alpha=0.25
+  Base channels: [64, 128, 256, 512]
+  Scaled channels: [16, 32, 64, 128]
+  Total parameters: 0.71M
+  Trainable parameters: 0.71M
+INFO:training.trainer:Trainer initialized on device: cuda
+INFO:training.trainer:Training config: {'batch_size': 128, 'num_epochs': 15, 'learning_rate': 0.1, 'momentum': 0.9, 'weight_decay': 0.0005, 'scheduler_type': 'cosine', 'step_size': 30, 'gamma': 0.1}
+INFO:training.trainer:Starting training...
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 1/15
+INFO:training.trainer:Train Loss: 3.9804, Train Acc: 8.18%
+INFO:training.trainer:Val Loss: 3.6956, Val Acc: 12.50%
+INFO:training.trainer:Learning Rate: 0.098907
+INFO:training.trainer:Saved best model with accuracy: 12.50%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 2/15
+INFO:training.trainer:Train Loss: 3.3884, Train Acc: 17.31%
+INFO:training.trainer:Val Loss: 3.5003, Val Acc: 17.10%
+INFO:training.trainer:Learning Rate: 0.095677
+INFO:training.trainer:Saved best model with accuracy: 17.10%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 3/15
+INFO:training.trainer:Train Loss: 2.9430, Train Acc: 25.67%
+INFO:training.trainer:Val Loss: 3.1009, Val Acc: 24.17%
+INFO:training.trainer:Learning Rate: 0.090451
+INFO:training.trainer:Saved best model with accuracy: 24.17%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 4/15
+INFO:training.trainer:Train Loss: 2.5948, Train Acc: 32.07%
+INFO:training.trainer:Val Loss: 2.6274, Val Acc: 31.22%
+INFO:training.trainer:Learning Rate: 0.083457
+INFO:training.trainer:Saved best model with accuracy: 31.22%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 5/15
+INFO:training.trainer:Train Loss: 2.3516, Train Acc: 37.64%
+INFO:training.trainer:Val Loss: 2.5185, Val Acc: 35.40%
+INFO:training.trainer:Learning Rate: 0.075000
+INFO:training.trainer:Saved best model with accuracy: 35.40%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 6/15
+INFO:training.trainer:Train Loss: 2.1570, Train Acc: 41.84%
+INFO:training.trainer:Val Loss: 2.2084, Val Acc: 40.95%
+INFO:training.trainer:Learning Rate: 0.065451
+INFO:training.trainer:Saved best model with accuracy: 40.95%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 7/15
+INFO:training.trainer:Train Loss: 1.9995, Train Acc: 45.21%
+INFO:training.trainer:Val Loss: 2.3307, Val Acc: 39.70%
+INFO:training.trainer:Learning Rate: 0.055226
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 8/15
+INFO:training.trainer:Train Loss: 1.8531, Train Acc: 48.70%
+INFO:training.trainer:Val Loss: 2.0468, Val Acc: 44.93%
+INFO:training.trainer:Learning Rate: 0.044774
+INFO:training.trainer:Saved best model with accuracy: 44.93%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 9/15
+INFO:training.trainer:Train Loss: 1.7198, Train Acc: 51.82%
+INFO:training.trainer:Val Loss: 1.9205, Val Acc: 47.60%
+INFO:training.trainer:Learning Rate: 0.034549
+INFO:training.trainer:Saved best model with accuracy: 47.60%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 10/15
+INFO:training.trainer:Train Loss: 1.5978, Train Acc: 54.84%
+INFO:training.trainer:Val Loss: 1.7562, Val Acc: 51.51%
+INFO:training.trainer:Learning Rate: 0.025000
+INFO:training.trainer:Saved best model with accuracy: 51.51%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 11/15
+INFO:training.trainer:Train Loss: 1.4792, Train Acc: 57.96%
+INFO:training.trainer:Val Loss: 1.6432, Val Acc: 54.09%
+INFO:training.trainer:Learning Rate: 0.016543
+INFO:training.trainer:Saved best model with accuracy: 54.09%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 12/15
+INFO:training.trainer:Train Loss: 1.3579, Train Acc: 60.98%
+INFO:training.trainer:Val Loss: 1.5614, Val Acc: 56.42%
+INFO:training.trainer:Learning Rate: 0.009549
+INFO:training.trainer:Saved best model with accuracy: 56.42%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 13/15
+INFO:training.trainer:Train Loss: 1.2469, Train Acc: 64.12%
+INFO:training.trainer:Val Loss: 1.4412, Val Acc: 59.36%
+INFO:training.trainer:Learning Rate: 0.004323
+INFO:training.trainer:Saved best model with accuracy: 59.36%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 14/15
+INFO:training.trainer:Train Loss: 1.1609, Train Acc: 66.40%
+INFO:training.trainer:Val Loss: 1.3809, Val Acc: 60.76%
+INFO:training.trainer:Learning Rate: 0.001093
+INFO:training.trainer:Saved best model with accuracy: 60.76%
+INFO:training.trainer:
+==================================================
+INFO:training.trainer:Epoch 15/15
+INFO:training.trainer:Train Loss: 1.1054, Train Acc: 67.94%
+INFO:training.trainer:Val Loss: 1.3537, Val Acc: 61.79%
+INFO:training.trainer:Learning Rate: 0.000000
+INFO:training.trainer:Saved best model with accuracy: 61.79%
+INFO:training.trainer:
+Training completed in 943.49 seconds
+INFO:training.trainer:Best validation accuracy: 61.79% at epoch 15
+INFO:__main__:
+Computing FLOPs for all models...
+INFO:evaluation.flops_calculator:Computing FLOPs for alpha=1.0
+WARNING:fvcore.nn.jit_analysis:Unsupported operator aten::add_ encountered 8 time(s)
+WARNING:fvcore.nn.jit_analysis:The following submodules of the model were never called during the trace of the graph. They may be unused, or they were accessed by direct calls to .forward() or via other python methods. 
+In the latter case they will have zeros for statistics, though their statistics will still contribute to their parent calling module.
+layer1.0.shortcut, layer1.1.shortcut, layer2.1.shortcut, layer3.1.shortcut, layer4.1.shortcut
+INFO:evaluation.flops_calculator:  FLOPs: 0.56 G
+INFO:evaluation.flops_calculator:  Params: 11.22 M
+INFO:evaluation.flops_calculator:Computing FLOPs for alpha=0.75
+WARNING:fvcore.nn.jit_analysis:Unsupported operator aten::add_ encountered 8 time(s)
+WARNING:fvcore.nn.jit_analysis:The following submodules of the model were never called during the trace of the graph. They may be unused, or they were accessed by direct calls to .forward() or via other python methods. 
+In the latter case they will have zeros for statistics, though their statistics will still contribute to their parent calling module.
+layer1.0.shortcut, layer1.1.shortcut, layer2.1.shortcut, layer3.1.shortcut, layer4.1.shortcut
+INFO:evaluation.flops_calculator:  FLOPs: 0.31 G
+INFO:evaluation.flops_calculator:  Params: 6.32 M
+INFO:evaluation.flops_calculator:Computing FLOPs for alpha=0.5
+WARNING:fvcore.nn.jit_analysis:Unsupported operator aten::add_ encountered 8 time(s)
+WARNING:fvcore.nn.jit_analysis:The following submodules of the model were never called during the trace of the graph. They may be unused, or they were accessed by direct calls to .forward() or via other python methods. 
+In the latter case they will have zeros for statistics, though their statistics will still contribute to their parent calling module.
+layer1.0.shortcut, layer1.1.shortcut, layer2.1.shortcut, layer3.1.shortcut, layer4.1.shortcut
+INFO:evaluation.flops_calculator:  FLOPs: 0.14 G
+INFO:evaluation.flops_calculator:  Params: 2.82 M
+INFO:evaluation.flops_calculator:Computing FLOPs for alpha=0.25
+WARNING:fvcore.nn.jit_analysis:Unsupported operator aten::add_ encountered 8 time(s)
+WARNING:fvcore.nn.jit_analysis:The following submodules of the model were never called during the trace of the graph. They may be unused, or they were accessed by direct calls to .forward() or via other python methods. 
+In the latter case they will have zeros for statistics, though their statistics will still contribute to their parent calling module.
+layer1.0.shortcut, layer1.1.shortcut, layer2.1.shortcut, layer3.1.shortcut, layer4.1.shortcut
+INFO:evaluation.flops_calculator:  FLOPs: 0.04 G
+INFO:evaluation.flops_calculator:  Params: 0.71 M
+INFO:__main__:
+============================================================
+INFO:__main__:FINAL RESULTS:
+INFO:__main__:============================================================
+INFO:__main__:   alpha  best_acc  training_time  total_flops_g  total_params_m
+0   1.00     71.46    1304.574385       0.556706       11.220132
+1   0.75     69.75    1053.082578       0.313720        6.323092
+2   0.50     67.93     764.866692       0.139941        2.820740
+3   0.25     61.79     943.492453       0.035367        0.713076
+INFO:__main__:
+Generating visualizations...
+INFO:visualization.results_plots:Saved accuracy vs FLOPs plot to ./results/figures/accuracy_vs_flops.png
+INFO:visualization.learning_curves:Saved comparison curves to ./results/figures/learning_curves_alpha_1.0.png
+INFO:visualization.learning_curves:Saved comparison curves to ./results/figures/learning_curves_alpha_0.75.png
+INFO:visualization.learning_curves:Saved comparison curves to ./results/figures/learning_curves_alpha_0.5.png
+INFO:visualization.learning_curves:Saved comparison curves to ./results/figures/learning_curves_alpha_0.25.png
+INFO:visualization.filters_viz:Visualizing filters for alpha=1.0
+INFO:visualization.filters_viz:Saved filters visualization to ./results/figures/filters_alpha_1.0.png
+INFO:visualization.filters_viz:Visualizing filters for alpha=0.75
+INFO:visualization.filters_viz:Saved filters visualization to ./results/figures/filters_alpha_0.75.png
+INFO:visualization.filters_viz:Visualizing filters for alpha=0.5
+INFO:visualization.filters_viz:Saved filters visualization to ./results/figures/filters_alpha_0.5.png
+INFO:visualization.filters_viz:Visualizing filters for alpha=0.25
+INFO:visualization.filters_viz:Saved filters visualization to ./results/figures/filters_alpha_0.25.png
+INFO:visualization.results_plots:Saved LaTeX table to ./results/tables/results_table.tex
+INFO:__main__:
+All experiments completed! Results saved to ./logs/experiment_20260415_003023
+OK: Experiments completed
+
+========================================
+ALL TASKS COMPLETED SUCCESSFULLY!
+========================================
+Для продолжения нажмите любую клавишу . . .
